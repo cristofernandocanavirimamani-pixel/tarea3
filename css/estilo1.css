@@ -1,0 +1,140 @@
+body{
+    background-color: red;
+}
+.padre{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 70px 70px 70px 70px 70px 70px 70px;
+    grid-template-areas: "c1 c1  c1"
+                         "c2 c3  c4"
+                         "c5 c5  c6"
+                         "c5 c5  c7"
+                         "c5 c5  c8"
+                         "c9 c10 c12"
+                         "c9 c11 c12";
+    grid-gap: 10px;
+}
+.caja1{
+    background-color: yellow;
+    grid-area: c1;
+}
+.caja2{
+    background-color: yellow;
+    grid-area: c2;
+}
+.caja3{
+    background-color: yellow;
+    grid-area: c3;
+}
+.caja4{
+    background-color: yellow;
+    grid-area: c4;
+}
+.caja5{
+    background-color: yellow;
+    grid-area: c5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.cir1{
+    background-color: blue;
+    border-radius: 100%;
+    width: 50px;
+    height: 50px;
+    position: relative;
+    top: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    grid-template-areas: "oj1 oj2"
+                         "boc boc";
+}
+.cir2{
+    background-color: blue;
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    position: relative;
+    top: 10px;
+}
+.orejas{
+    display: flex;
+    flex-direction: row;
+}
+.oreja1{
+    background-color: red;
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    position: relative;
+    top: 15px;
+    left: 25px;
+}
+.oreja2{
+    background-color: red;
+    width: 20px;
+    height: 20px;
+    border-radius: 100%;
+    position: relative;
+    top: 15px;
+    right: 25px;
+}
+.ojo1{
+    background-color: red;
+    width: 15px;
+    height: 15px;
+    border-radius: 100%;
+    grid-area: oj1;
+    position: relative;
+    top: 10px;
+    left: 5px;
+}
+.ojo2{
+    background-color: red;
+    width: 15px;
+    height: 15px;
+    border-radius: 100%;
+    grid-area: oj2;
+    position: relative;
+    top: 10px;
+    left: 5px;
+}
+.boca{
+    background-color: white;
+    width: 15px;
+    height: 15px;
+    border-radius: 100%;
+    grid-area: boc;
+    position: relative;
+    top: 5px;
+    left: 17px;
+}
+.caja6{
+    background-color: yellow;
+    grid-area: c6;
+}
+.caja7{
+    background-color: yellow;
+    grid-area: c7;
+}
+.caja8{
+    background-color: yellow;
+    grid-area: c8;
+}
+.caja9{
+    background-color: yellow;
+    grid-area: c9;
+}
+.caja10{
+    background-color: yellow;
+    grid-area: c10;
+}
+.caja11{
+    background-color: yellow;
+    grid-area: c11;
+}
+.caja12{
+    background-color: yellow;
+    grid-area: c12;
+}
